@@ -6,4 +6,4 @@
 ## Study공부
 
 ## Travel여행
-* [Sacramento Railroad Museum] 2/23
+* [[Sacramento Railroad Museum]] 2/23
