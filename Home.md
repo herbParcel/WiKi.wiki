@@ -4,7 +4,7 @@
 * [[역사의 역사]] 유시민 저, 2/23-Present
 
 ## Study공부
-* [[Copyright저작권법]]
+* [[Copyright Law저작권법]]
 
 ## Travel여행
 * [[Sacramento Railroad Museum]] 2/23
